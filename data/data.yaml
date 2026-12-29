@@ -1,0 +1,55 @@
+path: yolo
+train: images/train
+val: images/val
+
+nc: 49
+names:
+  - duplo_250
+  - duplo_2300
+  - duplo_3437
+  - duplo_2214
+  - duplo_3011
+  - duplo_4199
+  - duplo_4145
+  - duplo_4196
+  - duplo_4197
+  - duplo_27395
+  - duplo_10199
+  - duplo_11198
+  - duplo_2032
+  - duplo_2156
+  - duplo_2205
+  - duplo_2206
+  - duplo_2207
+  - duplo_2208
+  - duplo_2209
+  - duplo_2210
+  - duplo_2291
+  - duplo_2294
+  - duplo_2296
+  - duplo_2297
+  - duplo_2298
+  - duplo_2312
+  - duplo_2332
+  - duplo_2756
+  - duplo_31000
+  - duplo_3118
+  - duplo_3519
+  - duplo_3664
+  - duplo_3808
+  - duplo_4121
+  - duplo_4146
+  - duplo_4147
+  - duplo_4198
+  - duplo_4247
+  - duplo_4248
+  - duplo_4252
+  - duplo_4253
+  - duplo_4257
+  - duplo_4258
+  - duplo_4268
+  - duplo_4375
+  - duplo_4537
+  - duplo_4538
+  - duplo_6377
+  - duplo_92094

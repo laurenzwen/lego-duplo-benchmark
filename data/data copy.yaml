@@ -1,0 +1,20 @@
+path: yolo
+train: images/train
+val: images/val
+
+nc: 14
+names:
+  - duplo_3011
+  - duplo_40666
+  - duplo_4066a
+  - duplo_4196
+  - duplo_3437
+  - duplo_4198
+  - duplo_14721
+  - duplo_44524
+  - duplo_2291
+  - duplo_70676
+  - duplo_11344
+  - duplo_2301b
+  - duplo_2302
+  - duplo_98223

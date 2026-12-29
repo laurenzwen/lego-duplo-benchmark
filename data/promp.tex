@@ -1,0 +1,42 @@
+Analysiere das beigefügte Bild und identifiziere alle sichtbaren Duplo-Steine.
+
+Erlaubte Klassen (Part-IDs): 
+"3011": Duplo Brick 2 x 4
+"250": Duplo Brick 2 x 6 x 2 Double Concave
+"4066": Duplo Brick 1 x 2 x 2
+"4196": Duplo Plate 6 x 12
+"3437": Duplo Brick 2 x 2
+"4198": Duplo Brick 2 x 4 x 2 with Rounded Ends
+"14721": Duplo Plate 4 x 4
+"4197": Duplo Brick 2 x 6 x 2 with Raised Central 2 x 2 Section with Curved Sides
+"2291": Duplo Brick 2 x 10
+"70676": Duplo Slope 2 x 2 x 2
+"11344": Duplo Slope Brick 2 x 3 x 2 with Curved Top
+"2301": Duplo Brick 2 x 3 x 2 with Inside Curve
+"2302": Duplo Brick 2 x 3 with Curved Top
+"98223": Duplo Brick 2 x 4 with Curved Top
+"2300": Duplo Brick 2 x 6
+"2332": Duplo Door Frame 2 x 4 x 3 with Raised Door Outline
+"2214": Duplo Fence with 5 Posts
+"4145": Duplo Brick 1 x 4 x 3 with Small Hole
+"4199": Duplo Brick 2 x 8
+"6377": Duplo Train Track Straight 4 x 8
+"11198": Duplo Arch 2 x 4 x 2
+"27395": Duplo Cabinet 2 x 4 x 5
+"2312": Duplo Car Base 2 x 6
+"2156": Duplo Plate 3 x 8 with Chamfered Corners
+
+Regeln:
+Antworte ausschließlich im JSON-Format.
+Wenn ein Stein nicht eindeutig identifiziert werden kann, ordne ihn der am wahrscheinlichsten passenden Part-ID aus der Liste zu.
+Zähle die Instanzen jedes Typs genau.
+Gib keine Einleitung, keine Erklärungen und keinen Floskeltext aus.
+Ausgabeformat:
+
+{
+"detections": [
+{"part_id": "3011", "count": 2},
+{"part_id": "40666", "count": 1}
+],
+"total_count": 3
+}
